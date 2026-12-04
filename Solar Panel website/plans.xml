@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<solarPlans source="SolarWise educational sample data" currency="INR">
+  <plan id="starter" category="small">
+    <name>Starter</name>
+    <capacity unit="kW">2</capacity>
+    <panels wattage="550">4</panels>
+    <roofArea unit="sq ft">112</roofArea>
+    <monthlyGeneration unit="kWh">225</monthlyGeneration>
+    <bestFor>Compact homes with modest daytime use</bestFor>
+    <feature>Space-saving layout</feature>
+  </plan>
+  <plan id="family" category="medium">
+    <name>Family</name>
+    <capacity unit="kW">4</capacity>
+    <panels wattage="550">8</panels>
+    <roofArea unit="sq ft">224</roofArea>
+    <monthlyGeneration unit="kWh">450</monthlyGeneration>
+    <bestFor>Families with regular appliance use</bestFor>
+    <feature>Balanced household system</feature>
+  </plan>
+  <plan id="power" category="medium">
+    <name>Power Plus</name>
+    <capacity unit="kW">6</capacity>
+    <panels wattage="550">11</panels>
+    <roofArea unit="sq ft">308</roofArea>
+    <monthlyGeneration unit="kWh">675</monthlyGeneration>
+    <bestFor>Homes with higher daytime loads</bestFor>
+    <feature>More room for future demand</feature>
+  </plan>
+  <plan id="max" category="large">
+    <name>Max Solar</name>
+    <capacity unit="kW">10</capacity>
+    <panels wattage="550">19</panels>
+    <roofArea unit="sq ft">532</roofArea>
+    <monthlyGeneration unit="kWh">1125</monthlyGeneration>
+    <bestFor>Large homes or small commercial spaces</bestFor>
+    <feature>High-output rooftop solution</feature>
+  </plan>
+</solarPlans>
